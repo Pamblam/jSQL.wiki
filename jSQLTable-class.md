@@ -1,8 +1,7 @@
-This class represents a table in the database. The database is located in [`jSQL.tables`](#jsqltables) and is an object whose keys are table names and values are their respective [`jSQLTable`](#jsqltable-class) classes. 
+This class represents a table in the database. The database is located in [`jSQL.tables`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqltables) and is an object whose keys are table names and values are their respective [`jSQLTable`](https://github.com/Pamblam/jSQL/wiki/jSQLTable-class) classes. 
 
-These tables are altered and queried by [`jSQLQuery`](#jsqlquery-interface) objects, but may be interacted with directly if desired.
+These tables are altered and queried by [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) objects, but may be interacted with directly if desired.
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -11,7 +10,6 @@ These tables are altered and queried by [`jSQLQuery`](#jsqlquery-interface) obje
 
 The name of the table. (string)
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -20,7 +18,6 @@ The name of the table. (string)
 
 An array of the table's column names.
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -29,7 +26,6 @@ An array of the table's column names.
 
 A 2D array of the table's data.
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -37,7 +33,6 @@ A 2D array of the table's data.
 
 An object whos keys are column names and values are their respective array index.
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -57,7 +52,6 @@ Renames a column in the table.
 jSQL.tables.Users.renameColumn('Name', 'FullName');
 jSQL.persist();
 ```
-[Back to Top](#jsql)
 
 ----------
 
@@ -76,7 +70,6 @@ Adds a column to a table.
 jSQL.tables.Users.addColumn('FavoriteColor', 'Green');
 jSQL.persist();
 ```
-[Back to Top](#jsql)
 
 ----------
 
@@ -103,7 +96,6 @@ jSQL.tables.Products.loadData(data);
 jSQL.persist();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -124,6 +116,5 @@ jSQL.tables.Products.insertRow(data);
 jSQL.persist();
 ```
 
-[Back to Top](#jsql)
 
 ----------
