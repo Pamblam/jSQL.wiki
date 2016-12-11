@@ -1,4 +1,4 @@
-All queries are executed by a [`jSQLQuery`](#jsqlquery-interface) object. This object allows you to refine a query, provide values to a prepared statement, get the results of a query, etc. 
+All queries are executed by a [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object. This object allows you to refine a query, provide values to a prepared statement, get the results of a query, etc. 
 
 There are two ways to create any given query:
 
