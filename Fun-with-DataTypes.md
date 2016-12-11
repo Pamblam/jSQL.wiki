@@ -2,7 +2,6 @@ Javascript Query Language supports a  handful of built-in data types for all sor
 
 jSQL does provide an API for adding your own data type definitions, which is useful for storing instances of your own custom objects.
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -32,7 +31,6 @@ jSQL does provide an API for adding your own data type definitions, which is use
  - AMBI
    - Stores functions and JS Date objects, everything else is converted to a string.
    
-[Back to Top](#jsql)
 
 ----------
 
@@ -62,6 +60,5 @@ When using custom data types, it is important to defin them before the database 
     	}
     });
 
-[Back to Top](#jsql)
 
 ----------
