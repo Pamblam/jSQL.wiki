@@ -2,7 +2,7 @@ All queries are executed by a [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki
 
 There are two ways to create any given query:
 
- 1. Using the query constructor for the required query type ([`jSQL.createTable`](#jsqlcreatetablename-columns), [`jSQL.dropTable`](#jsqldroptabletablename), [`jSQL.select`](#jsqlselectcolumns),  [`jSQL.update`](#jsqlupdatetablename),  [`jSQL.deleteFrom`](#jsqldeletefromtablename), or [`jSQL.insertInto`](#jsqlinsertintotablename))
+ 1. Using the query constructor for the required query type ([`jSQL.createTable`](#jsqlcreatetableparams), [`jSQL.dropTable`](#jsqldroptabletablename), [`jSQL.select`](#jsqlselectcolumns),  [`jSQL.update`](#jsqlupdatetablename),  [`jSQL.deleteFrom`](#jsqldeletefromtablename), or [`jSQL.insertInto`](#jsqlinsertintotablename))
  2. Using the SQL Parser ([`jSQL.query`](#jsqlquerysqlquery)) Which will parse an SQL statement and return the [`jSQLQuery`](#jsqlquery-interface) object of the correct type. 
 
 [Back to Top](#jsql)
