@@ -14,7 +14,7 @@ Parse a raw query or prepared statement from an SQL string. This method understa
 
 ##### Parameters
 
- - **sqlQuery**: A string. An SQL query to be parsed and executed on the database. jSQL understands a subset of standard SQL which is covered under the [jSQL Syntax](#jsql-syntax) header.
+ - **sqlQuery**: A string. An SQL query to be parsed and executed on the database. jSQL understands a subset of standard SQL which is covered under the [jSQL Syntax](https://github.com/Pamblam/jSQL/wiki/jSQL-Syntax) header.
 
 ##### Returns
 
