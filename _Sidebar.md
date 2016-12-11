@@ -7,7 +7,7 @@
 
 [**Querying the Database**](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database)
  - [`jSQL.query`](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database#jsqlquerysqlquery)
- - [`jSQL.createTable`](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database#jsqlcreatetablename-columns)
+ - [`jSQL.createTable`](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database#jsqlcreatetableparams)
  - [`jSQL.select`](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database#jsqlselectcolumns)
  - [`jSQL.insertInto`](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database#jsqlinsertintotablename)
  - [`jSQL.dropTable`](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database#jsqldroptabletablename)
