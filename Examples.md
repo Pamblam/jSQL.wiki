@@ -45,6 +45,4 @@ jSQL.query('DROP TABLE `Users`').execute();
 jSQL.dropTable('Users').execute();
 ```
 
-[Back to Top](#jsql)
-
 ----------
