@@ -59,9 +59,9 @@
  - [DROP Query syntax](https://github.com/Pamblam/jSQL/wiki/jSQL-Syntax#drop-query-syntax)
  - [DELETE Query syntax](https://github.com/Pamblam/jSQL/wiki/jSQL-Syntax#delete-query-syntax)
 
-[**Fun with DataTypes**](#fun-with-datatypes)
- - [Supported Types](#supported-types)
- - [Creating custom DataTypes](#creating-custom-datatypes)
+[**Fun with DataTypes**](https://github.com/Pamblam/jSQL/wiki/Fun-with-DataTypes)
+ - [Supported Types](https://github.com/Pamblam/jSQL/wiki/Fun-with-DataTypes#supported-types)
+ - [Creating custom DataTypes](https://github.com/Pamblam/jSQL/wiki/Fun-with-DataTypes#creating-custom-datatypes)
 
 [**Examples**](#examples)
 
