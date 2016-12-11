@@ -1,8 +1,8 @@
-The [`jSQL.query`](#jsqlquerysqlquery) method understands a subset of mySQL. It can parse and execute basic CRUD queries as well as DROP table queries.
+The [`jSQL.query`](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database#jsqlquerysqlquery) method understands a subset of mySQL. It can parse and execute basic CRUD queries as well as DROP table queries.
 
 jSQL ignores whitespace.
 
-jSQL handles Prepared Statements and will replace question marks with values passed to the query's [`execute`](#jsqlqueryexecutepreparedvals) method.
+jSQL handles Prepared Statements and will replace question marks with values passed to the query's [`execute`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlqueryexecutepreparedvals) method.
 
 jSQL ignores case except when dealing with table or column names or values.
 
@@ -31,7 +31,6 @@ CREATE TABLE [IF NOT EXISTS] tbl_name
     (column name,...)
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -45,7 +44,6 @@ UPDATE table_name
     [LIMIT row_count]
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -57,7 +55,6 @@ INSERT INTO tbl_name
     VALUES (value,...)
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -67,7 +64,6 @@ INSERT INTO tbl_name
 DROP TABLE tbl_name
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -79,6 +75,5 @@ DELETE FROM tbl_name
     [LIMIT row_count]
 ```
 
-[Back to Top](#jsql)
 
 ----------
