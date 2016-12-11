@@ -63,6 +63,6 @@
  - [Supported Types](https://github.com/Pamblam/jSQL/wiki/Fun-with-DataTypes#supported-types)
  - [Creating custom DataTypes](https://github.com/Pamblam/jSQL/wiki/Fun-with-DataTypes#creating-custom-datatypes)
 
-[**Examples**](#examples)
+[**Examples**](https://github.com/Pamblam/jSQL/wiki/Examples)
 
 [**License**](#license)
