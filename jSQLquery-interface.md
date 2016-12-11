@@ -4,8 +4,6 @@ While all the methods of this interface are available in all of the classes that
 
 For example, in SQL, you would NOT say `UPDATE USERS WHERE B = 3 SET C = 4`. Likewise, in jSQL you wouldn't say `jSQL.update(`users`).where('B').equals(3).set({C:4})` The correct SQL syntax is `UPDATE USERS SET C = 4 WHERE B = 3` and likewise, the correct jSQL syntax is `jSQL.update(`users`).set({C:4}).where('B').equals(3)`.
 
-[Back to Top](#jsql)
-
 ----------
 
 #### `jSQLQuery.ifNotExists()`
@@ -14,15 +12,13 @@ Used for "CREATE" queries to set a flag that will prevent overwriting this table
 
 ##### Returns
 
- - The [`jSQLQuery`](#jsqlquery-interface) object.
+ - The [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object.
 
 ##### Example
 
 ```
 jSQL.createTable('Users').ifNotExists().execute();
 ```
-
-[Back to Top](#jsql)
 
 ----------
 
@@ -36,15 +32,13 @@ Used for ALL query types. This function executes the query, setting the result s
 
 ##### Returns
 
- - The [`jSQLQuery`](#jsqlquery-interface) object.
+ - The [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object.
 
 ##### Example
 
 ```
 jSQL.query('UPDATE Users SET Name = ?').execute(['Frank']);
 ```
-
-[Back to Top](#jsql)
 
 ----------
 
@@ -72,8 +66,6 @@ var query =
 var Frank = query.fetch('ASSOC');
 ```
 
-[Back to Top](#jsql)
-
 ----------
 
 #### `jSQLQuery.fetchAll(mode)`
@@ -97,8 +89,6 @@ query.execute();
 var oldPeople = query.fetchAll('ASSOC');
 ```
 
-[Back to Top](#jsql)
-
 ----------
 
 #### `jSQLQuery.values(data)`
@@ -111,7 +101,7 @@ Used for "INSERT" queries to set the values to be inserted into the newly create
 
 ##### Returns
 
- - The [`jSQLQuery`](#jsqlquery-interface) object.
+ - The [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object.
 
 ##### Example
 
@@ -119,8 +109,6 @@ Used for "INSERT" queries to set the values to be inserted into the newly create
 var q = jSQL.insertInto('Users').values({Name: "?", Age: "?"});
 q.execute(['Susan', 37]);
 ```
-
-[Back to Top](#jsql)
 
 ----------
 
@@ -134,7 +122,7 @@ Used for "UPDATE" queries to set the columns and values to be altered.
 
 ##### Returns
 
- - The [`jSQLQuery`](#jsqlquery-interface) object.
+ - The [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object.
 
 ##### Example
 
@@ -142,8 +130,6 @@ Used for "UPDATE" queries to set the columns and values to be altered.
 var q = jSQL.insertInto('Users').values({Name: "?", Age: "?"});
 q.execute(['Susan', 37]);
 ```
-
-[Back to Top](#jsql)
 
 ----------
 
@@ -157,15 +143,13 @@ Used for "DELETE", "SELECT", and "UPDATE" queries to refine the result set, or t
 
 ##### Returns
 
- - The [`jSQLWhereClause`](#jsqlwhereclause-class) object that belongs to the current [`jSQLQuery`](#jsqlquery-interface) object.
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object that belongs to the current [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object.
 
 ##### Example
 
 ```
 jSQL.deleteFrom('Users').where('Age').greaterThan(37).execute();
 ```
-
-[Back to Top](#jsql)
 
 ----------
 
@@ -179,14 +163,12 @@ Used for ""SELECT" queries to define the table from which to pull the results.
 
 ##### Returns
 
- - The [`jSQLQuery`](#jsqlquery-interface) object.
+ - The [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object.
 
 ##### Example
 
 ```
 var allUsers = jSQL.select('*').from('Users').execute().fetchAll();
 ```
-
-[Back to Top](#jsql)
 
 ----------
