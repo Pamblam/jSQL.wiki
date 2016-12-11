@@ -73,4 +73,4 @@ jSQL (javascript Query Language) is a persistent client-side database and SQL en
 
 [**Examples**](https://github.com/Pamblam/jSQL/wiki/Examples)
 
-[**License**](#license)
+[**License**](https://github.com/Pamblam/jSQL/wiki/License)
