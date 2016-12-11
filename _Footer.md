@@ -1,1 +1,1 @@
-<p align="center"><a href="https://github.com/Pamblam/jSQL/wiki/jSQL-Docs">jSQL Docs Home</a>  |  <a href="https://github.com/Pamblam/jSQL">jSQL on GitHub</a></p>
+<p align="center"><a href="https://github.com/Pamblam/jSQL/wiki">jSQL Docs Home</a>  |  <a href="https://github.com/Pamblam/jSQL">jSQL on GitHub</a></p>
