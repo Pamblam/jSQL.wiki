@@ -3,16 +3,14 @@ All queries are executed by a [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki
 There are two ways to create any given query:
 
  1. Using the query constructor for the required query type ([`jSQL.createTable`](#jsqlcreatetableparams), [`jSQL.dropTable`](#jsqldroptabletablename), [`jSQL.select`](#jsqlselectcolumns),  [`jSQL.update`](#jsqlupdatetablename),  [`jSQL.deleteFrom`](#jsqldeletefromtablename), or [`jSQL.insertInto`](#jsqlinsertintotablename))
- 2. Using the SQL Parser ([`jSQL.query`](#jsqlquerysqlquery)) Which will parse an SQL statement and return the [`jSQLQuery`](#jsqlquery-interface) object of the correct type. 
-
-[Back to Top](#jsql)
+ 2. Using the SQL Parser ([`jSQL.query`](#jsqlquerysqlquery)) Which will parse an SQL statement and return the [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object of the correct type. 
 
 ----------
 
 
 #### `jSQL.query(sqlQuery)`
 
-Parse a raw query or prepared statement from an SQL string. This method understands a subset of standard SQL and returns a [`jSQLQuery`](#jsqlquery-interface) object.
+Parse a raw query or prepared statement from an SQL string. This method understands a subset of standard SQL and returns a [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object.
 
 ##### Parameters
 
@@ -20,7 +18,7 @@ Parse a raw query or prepared statement from an SQL string. This method understa
 
 ##### Returns
 
- - A [`jSQLQuery`](#jsqlquery-interface) object of the appropriate type: "CREATE", "UPDATE", "SELECT", "INSERT", "DROP", or "DELETE".
+ - A [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object of the appropriate type: "CREATE", "UPDATE", "SELECT", "INSERT", "DROP", or "DELETE".
 
 ##### Example
 
@@ -28,7 +26,6 @@ Parse a raw query or prepared statement from an SQL string. This method understa
 jSQL.query('UPDATE `Users` SET Age = 0 WHERE Age <= 18').execute();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -43,7 +40,7 @@ Create a query that can create and populate a table new table in the database.
 
 ##### Returns
 
- - A [`jSQLQuery`](#jsqlquery-interface) object of type "CREATE".
+ - A [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object of type "CREATE".
 
 ##### Example
 
@@ -54,7 +51,6 @@ jSQL.createTable({Users:{
 }}).ifNotExists().execute();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -71,7 +67,7 @@ Create a query that can create and populate a table new table in the database.
 
 ##### Returns
 
- - A [`jSQLQuery`](#jsqlquery-interface) object of type "CREATE".
+ - A [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object of type "CREATE".
 
 ##### Example
 
@@ -82,7 +78,6 @@ users.push({Name: 'Susan', Age: 37, PhoneNumber: "888-111-0000"});
 jSQL.createTable('Users', ['Name', 'Age', 'PhoneNumber']).execute(users);
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -96,7 +91,7 @@ Create a query that will gather a result set from a table to be fetched.
 
 ##### Returns
 
- - A [`jSQLQuery`](#jsqlquery-interface) object of type "SELECT".
+ - A [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object of type "SELECT".
 
 ##### Example
 
@@ -105,7 +100,6 @@ var query = jSQL.select("*").from('Users').execute();
 var users = query.fetchAll();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -119,7 +113,7 @@ Create a query that will insert rows into a table.
 
 ##### Returns
 
- - A [`jSQLQuery`](#jsqlquery-interface) object of type "INSERT".
+ - A [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object of type "INSERT".
 
 ##### Example
 
@@ -127,7 +121,6 @@ Create a query that will insert rows into a table.
 var query = jSQL.insertInto('Users').values({Name: 'Jill', Age: 25}).execute();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -141,7 +134,7 @@ Create a query that will delete a table.
 
 ##### Returns
 
- - A [`jSQLQuery`](#jsqlquery-interface) object of type "DROP".
+ - A [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object of type "DROP".
 
 ##### Example
 
@@ -149,7 +142,6 @@ Create a query that will delete a table.
 var query = jSQL.dropTable('Users').execute();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -164,7 +156,7 @@ Create a query that will alter records in a table.
 
 ##### Returns
 
- - A [`jSQLQuery`](#jsqlquery-interface) object of type "UPDATE".
+ - A [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object of type "UPDATE".
 
 ##### Example
 
@@ -176,7 +168,6 @@ jSQL.update('Users')
     .execute();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -191,7 +182,7 @@ Create a query that will delete records in a table.
 
 ##### Returns
 
- - A [`jSQLQuery`](#jsqlquery-interface) object of type "DELETE".
+ - A [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object of type "DELETE".
 
 ##### Example
 
@@ -199,3 +190,6 @@ Create a query that will delete records in a table.
 // Without a WHERE clause, this will truncate the table.
 jSQL.deleteFrom(`Users`).execute();
 ```
+
+
+----------
