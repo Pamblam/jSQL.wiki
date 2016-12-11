@@ -28,7 +28,7 @@ SELECT
 ####CREATE Query syntax
 ```
 CREATE TABLE [IF NOT EXISTS] tbl_name
-    (column name,...)
+    (column name [column definition],...)
 ```
 
 
