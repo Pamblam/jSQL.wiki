@@ -1,6 +1,5 @@
 For query types that have a where clause ("DELETE", "SELECT", and "UPDATE"), this method is accessed via the query's [`where()`](#jsqlwhereclausewherecolumn) method. This is used to filter and sort results in a "SELECT" query or the results to be edited or delete with "DELETE" and "UPDATE" queries.
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -14,7 +13,7 @@ Set a column to add a filter to.
 
 ##### Returns
 
- - The [`jSQLWhereClause`](#jsqlwhereclause-class) object.
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object.
 
 ##### Example
 
@@ -28,7 +27,6 @@ var allSusans =
     .fetchAll();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -42,7 +40,7 @@ Filter results to ones where the filtered column matches the given value
 
 ##### Returns
 
- - The [`jSQLWhereClause`](#jsqlwhereclause-class) object.
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object.
 
 ##### Example
 
@@ -56,7 +54,6 @@ var OldUsers =
     .fetchAll();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -66,7 +63,7 @@ For use with "LIKE" modifiers which are used with a prepared query.
 
 ##### Returns
 
- - The [`jSQLWhereClause`](#jsqlwhereclause-class) object.
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object.
 
 ##### Example
 
@@ -80,7 +77,6 @@ var PatrioticUsers =
     .fetchAll();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -94,7 +90,7 @@ Filter results to ones where the filtered column does not match the given value
 
 ##### Returns
 
- - The [`jSQLWhereClause`](#jsqlwhereclause-class) object.
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object.
 
 ##### Example
 
@@ -108,7 +104,6 @@ var EveryoneButSusan =
     .fetchAll();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -122,7 +117,7 @@ Filter results to ones where the filtered column is less than the given value
 
 ##### Returns
 
- - The [`jSQLWhereClause`](#jsqlwhereclause-class) object.
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object.
 
 ##### Example
 
@@ -136,7 +131,6 @@ var hipsters =
     .fetchAll();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -150,7 +144,7 @@ Filter results to ones where the filtered column contains the given substring.
 
 ##### Returns
 
- - The [`jSQLWhereClause`](#jsqlwhereclause-class) object.
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object.
 
 ##### Example
 
@@ -164,7 +158,6 @@ var UsersLikeBob =
     .fetchAll();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -178,7 +171,7 @@ Filter results to ones where the filtered column ends with the given substring.
 
 ##### Returns
 
- - The [`jSQLWhereClause`](#jsqlwhereclause-class) object.
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object.
 
 ##### Example
 
@@ -192,7 +185,6 @@ var nameEndsWithB =
     .fetchAll();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -206,7 +198,7 @@ Filter results to ones where the filtered column begins with the given substring
 
 ##### Returns
 
- - The [`jSQLWhereClause`](#jsqlwhereclause-class) object.
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object.
 
 ##### Example
 
@@ -220,7 +212,6 @@ var nameBeginsWithB =
     .fetchAll();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -234,7 +225,7 @@ Begin an additional condition. Results must match both this condition and the pr
 
 ##### Returns
 
- - The [`jSQLWhereClause`](#jsqlwhereclause-class) object.
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object.
 
 ##### Example
 
@@ -250,7 +241,6 @@ var nameBeginsAndEndsWithB =
     .fetchAll();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -264,7 +254,7 @@ Begin an additional condition. Results must match either this condition or the p
 
 ##### Returns
 
- - The [`jSQLWhereClause`](#jsqlwhereclause-class) object.
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object.
 
 ##### Example
 
@@ -280,7 +270,6 @@ var nameBeginsOrEndsWithB =
     .fetchAll();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -294,7 +283,7 @@ Limit the rows returned, deleted, or updated.
 
 ##### Returns
 
- - The [`jSQLWhereClause`](#jsqlwhereclause-class) object.
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object.
 
 ##### Example
 
@@ -307,7 +296,6 @@ var first3Users =
     .fetchAll();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -321,7 +309,7 @@ Sort the result set. Only useful for "SELECT" queries.
 
 ##### Returns
 
- - The [`jSQLWhereClause`](#jsqlwhereclause-class) object.
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object.
 
 ##### Example
 
@@ -336,7 +324,6 @@ var first3Users =
     .fetchAll();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -346,7 +333,7 @@ Sort the result set ASCENDING. Only useful for "SELECT" queries.
 
 ##### Returns
 
- - The [`jSQLWhereClause`](#jsqlwhereclause-class) object.
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object.
 
 ##### Example
 
@@ -361,7 +348,6 @@ var first3Users =
     .fetchAll();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
@@ -371,7 +357,7 @@ Sort the result set DESCENDING. Only useful for "SELECT" queries.
 
 ##### Returns
 
- - The [`jSQLWhereClause`](#jsqlwhereclause-class) object.
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object.
 
 ##### Example
 
@@ -386,13 +372,12 @@ var first3Users =
     .fetchAll();
 ```
 
-[Back to Top](#jsql)
 
 ----------
 
 #### `jSQLWhereClause.execute()`
 
-Builds the result set based on conditions and prepared values provided and then executes the query's [`execute`](#jsqlqueryexecutepreparedvals) method and returns the query itself rather than the query's where clause.
+Builds the result set based on conditions and prepared values provided and then executes the query's [`execute`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlqueryexecutepreparedvals) method and returns the query itself rather than the query's where clause.
 
 ##### Returns
 
@@ -408,6 +393,5 @@ var allUsers =
     .fetchAll();
 ```
 
-[Back to Top](#jsql)
 
 ----------
