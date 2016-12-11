@@ -40,6 +40,6 @@ jSQL.persist();
 
 #### `jSQL.tables`
 
-An object containing a [`jSQLTable`](#jsqltable-class) object for each of your tables. If you have a table called `myTable`, it is located in `jSQL.tables.myTable`.
+An object containing a [`jSQLTable`](https://github.com/Pamblam/jSQL/wiki/jSQLTable-class) object for each of your tables. If you have a table called `myTable`, it is located in `jSQL.tables.myTable`.
 
 ----------
