@@ -65,4 +65,4 @@
 
 [**Examples**](https://github.com/Pamblam/jSQL/wiki/Examples)
 
-[**License**](#license)
+[**License**](https://github.com/Pamblam/jSQL/wiki/License)
