@@ -36,6 +36,34 @@ Create a query that can create and populate a table new table in the database.
 
 ##### Parameters
 
+ - **params**: An object containing one property, it's name is the name of the table being created, it's value is an array of column definition objects. Each definition object contains a property for the name of the column, the column type and the arguments for the column type. See the Fun with DataTypes section for more info about types.
+
+##### Returns
+
+ - A [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object of type "CREATE".
+
+##### Example
+
+```
+jSQL.createTable({Users:[
+    {name: "Name", type: "VARCHAR", args: [30]},
+    {name: "Age", type: "INT", args: []},
+]}).ifNotExists().execute();
+```
+
+
+----------
+
+#### `jSQL.createTable(params) (v<1.4 - Deprecated)`
+
+Create a query that can create and populate a table new table in the database.
+
+##### Deprecated
+
+Due to a bug noted in (Issue #2)[https://github.com/Pamblam/jSQL/issues/2] this signature has been removed as of version 1.4. Use [`jSQL.createTable(params)`](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database#jsqlcreatetableparams) instead.
+
+##### Parameters
+
  - **params**: An object containing one property, it's name is the name of the table being created, it's value is an object that represent the column definitions. The column definition object contains a property for each column, it's name is the column type and it's value is the definition for that column, including a "type" parameter and an "args" parameter. See the Fun with DataTypes section for more info about types.
 
 ##### Returns
@@ -46,8 +74,8 @@ Create a query that can create and populate a table new table in the database.
 
 ```
 jSQL.createTable({Users:{
-    Name: {"VARCHAR", args:[30]},
-    Age: {"INT", args:[]},
+    Name: {type: "VARCHAR", args: [30]},
+    Age: {type: "INT", args: []},
 }}).ifNotExists().execute();
 ```
 
