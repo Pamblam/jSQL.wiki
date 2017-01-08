@@ -59,6 +59,10 @@ jSQL (javascript Query Language) is a persistent client-side database and SQL en
  - [`jSQLWhereClause.desc`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclausedesc)
  - [`jSQLWhereClause.execute`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclauseexecute)
 
+[**jSQL Helper Methods**](https://github.com/Pamblam/jSQL/wiki/Helper-Methods)
+ - [`jSQL.reset`](https://github.com/Pamblam/jSQL/wiki/Helper-Methods#jsqlreset)
+ - [`jSQL.minify`](https://github.com/Pamblam/jSQL/wiki/Helper-Methods#jsqlminifysql)
+
 [**jSQL Syntax**](https://github.com/Pamblam/jSQL/wiki/jSQL-Syntax)
  - [SELECT Query syntax](https://github.com/Pamblam/jSQL/wiki/jSQL-Syntax#select-query-syntax)
  - [CREATE Query syntax](https://github.com/Pamblam/jSQL/wiki/jSQL-Syntax#create-query-syntax)
