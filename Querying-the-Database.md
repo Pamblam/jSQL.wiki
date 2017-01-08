@@ -60,7 +60,7 @@ Create a query that can create and populate a table new table in the database.
 
 ##### Deprecated
 
-Due to a bug noted in (Issue #2)[https://github.com/Pamblam/jSQL/issues/2] this signature has been removed as of version 1.4. Use [`jSQL.createTable(params)`](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database#jsqlcreatetableparams) instead.
+Due to a bug noted in [Issue #2](https://github.com/Pamblam/jSQL/issues/2) this signature has been removed as of version 1.4. Use [`jSQL.createTable(params)`](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database#jsqlcreatetableparams) instead.
 
 ##### Parameters
 
