@@ -212,7 +212,7 @@ jSQL.deleteFrom('Users').where('Age').greaterThan(37).orderBy('Age').asc().limit
 
 #### `jSQLQuery.desc()`
 
-Used for "DELETE", "SELECT", and "UPDATE" queries to sort the result set, or the set of results to be altered or deleted, in an DESCENDING order.
+Used for "DELETE", "SELECT", and "UPDATE" queries to sort the result set, or the set of results to be altered or deleted, in a DESCENDING order.
 
 ##### Returns
 
@@ -222,6 +222,22 @@ Used for "DELETE", "SELECT", and "UPDATE" queries to sort the result set, or the
 
 ```
 jSQL.deleteFrom('Users').where('Age').greaterThan(37).orderBy('Age').desc().limit(2, 7).execute();
+```
+
+----------
+
+#### `jSQLQuery.distinct()`
+
+Used for "DELETE", "SELECT", and "UPDATE" queries to ensure all rows in the result set are unique.
+
+##### Returns
+
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object that belongs to the current [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object.
+
+##### Example
+
+```
+jSQL.select("*").distinct().from("myTable").execute();
 ```
 
 ----------
