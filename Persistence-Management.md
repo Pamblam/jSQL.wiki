@@ -24,7 +24,25 @@ jSQL.load(function(){
 ----------
 
 
-#### `jSQL.persist()`
+#### `jSQL.persist()` (Deprecated)
+
+Commit any changes made to the database from memory to the user's hard drive.
+
+##### Deprecated
+
+To be removed in future version. Use jSQL.commit() instead.
+
+##### Example
+
+```
+jSQL.dropTable('Users');
+jSQL.persist();
+```
+
+----------
+
+
+#### `jSQL.commit()`
 
 Commit any changes made to the database from memory to the user's hard drive.
 
@@ -32,7 +50,7 @@ Commit any changes made to the database from memory to the user's hard drive.
 
 ```
 jSQL.dropTable('Users');
-jSQL.persist();
+jSQL.commit();
 ```
 
 ----------
