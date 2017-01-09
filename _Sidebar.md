@@ -33,6 +33,11 @@
  - [`jSQLQuery.set`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlquerysetdata)
  - [`jSQLQuery.where`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlquerywherecolumn)
  - [`jSQLQuery.from`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlqueryfromtable)
+ - [`jSQLQuery.limit`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlquerylimitlimit-offset)
+ - [`jSQLQuery.orderBy`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlqueryorderbycolumn)
+ - [`jSQLQuery.asc`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlqueryasc)
+ - [`jSQLQuery.desc`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlquerydesc)
+ - [`jSQLQuery.distinct`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlquerydistinct)
 
 [**`jSQLWhereClause` class**](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class)
  - [`jSQLWhereClause.where`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclausewherecolumn)
