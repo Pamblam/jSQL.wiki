@@ -50,7 +50,7 @@
  - [`jSQLWhereClause.beginsWith`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclausebeginswithvalue)
  - [`jSQLWhereClause.and`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclauseandcolumn)
  - [`jSQLWhereClause.or`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclauseorcolumn)
- - [`jSQLWhereClause.limit`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclauselimitlimit)
+ - [`jSQLWhereClause.limit`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclauselimitlimit-offset)
  - [`jSQLWhereClause.orderBy`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclauseorderbycolumn)
  - [`jSQLWhereClause.asc`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclauseasc)
  - [`jSQLWhereClause.desc`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclausedesc)
