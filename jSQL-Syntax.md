@@ -14,6 +14,7 @@ jSQL permits the use of backticks (`) around table and column names, but they ar
 ####SELECT Query syntax
 ```
 SELECT
+    [DISTINCT|DISTINCTROW|ALL]
     column_name [, column_name ...]
     FROM table
     [WHERE where_condition]
