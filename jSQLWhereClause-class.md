@@ -273,13 +273,14 @@ var nameBeginsOrEndsWithB =
 
 ----------
 
-#### `jSQLWhereClause.limit(limit)`
+#### `jSQLWhereClause.limit(limit, offset)`
 
 Limit the rows returned, deleted, or updated.
 
 ##### Parameters
 
  - **limit**:  The number of rows to limit to.
+ - **offset**:  The index at which to begin the result set.
 
 ##### Returns
 
