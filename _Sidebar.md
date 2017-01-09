@@ -2,7 +2,8 @@
 
 [**Persistence Management**](https://github.com/Pamblam/jSQL/wiki/Persistence-Management)
  - [`jSQL.load`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqlloadonloadcallback)
- - [`jSQL.persist`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqlpersist)
+ - [`jSQL.persist`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqlpersist-deprecated)
+ - [`jSQL.commit`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqlcommit)
  - [`jSQL.tables`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqltables)
 
 [**Querying the Database**](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database)
