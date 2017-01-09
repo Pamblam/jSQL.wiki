@@ -10,7 +10,8 @@ jSQL (javascript Query Language) is a persistent client-side database and SQL en
 
 [**Persistence Management**](https://github.com/Pamblam/jSQL/wiki/Persistence-Management)
  - [`jSQL.load`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqlloadonloadcallback)
- - [`jSQL.persist`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqlpersist)
+ - [`jSQL.persist`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqlpersist-deprecated)
+ - [`jSQL.commit`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqlcommit)
  - [`jSQL.tables`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqltables)
 
 [**Querying the Database**](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database)
@@ -41,6 +42,11 @@ jSQL (javascript Query Language) is a persistent client-side database and SQL en
  - [`jSQLQuery.set`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlquerysetdata)
  - [`jSQLQuery.where`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlquerywherecolumn)
  - [`jSQLQuery.from`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlqueryfromtable)
+ - [`jSQLQuery.limit`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlquerylimitlimit-offset)
+ - [`jSQLQuery.orderBy`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlqueryorderbycolumn)
+ - [`jSQLQuery.asc`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlqueryasc)
+ - [`jSQLQuery.desc`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlquerydesc)
+ - [`jSQLQuery.distinct`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlquerydistinct)
 
 [**`jSQLWhereClause` class**](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class)
  - [`jSQLWhereClause.where`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclausewherecolumn)
@@ -53,7 +59,7 @@ jSQL (javascript Query Language) is a persistent client-side database and SQL en
  - [`jSQLWhereClause.beginsWith`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclausebeginswithvalue)
  - [`jSQLWhereClause.and`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclauseandcolumn)
  - [`jSQLWhereClause.or`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclauseorcolumn)
- - [`jSQLWhereClause.limit`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclauselimitlimit)
+ - [`jSQLWhereClause.limit`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclauselimitlimit-offset)
  - [`jSQLWhereClause.orderBy`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclauseorderbycolumn)
  - [`jSQLWhereClause.asc`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclauseasc)
  - [`jSQLWhereClause.desc`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class#jsqlwhereclausedesc)
