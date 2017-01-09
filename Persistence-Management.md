@@ -30,7 +30,7 @@ Commit any changes made to the database from memory to the user's hard drive.
 
 ##### Deprecated
 
-To be removed in future version. Use jSQL.commit() instead.
+To be removed in future version. Use [`jSQL.commit()`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqlcommit) instead.
 
 ##### Example
 
