@@ -153,6 +153,79 @@ jSQL.deleteFrom('Users').where('Age').greaterThan(37).execute();
 
 ----------
 
+#### `jSQLQuery.limit(limit, offset)`
+
+Used for "DELETE", "SELECT", and "UPDATE" queries to limit the result set, or the set of results to be altered or deleted.
+
+##### Parameters
+
+ - **limit**:  The maximum number of results allowed in the set.
+ - **offset**: The index at which to start the result set.
+
+##### Returns
+
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object that belongs to the current [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object.
+
+##### Example
+
+```
+jSQL.deleteFrom('Users').where('Age').greaterThan(37).limit(2, 7).execute();
+```
+
+----------
+
+#### `jSQLQuery.orderBy(column)`
+
+Used for "DELETE", "SELECT", and "UPDATE" queries to sort the result set, or the set of results to be altered or deleted.
+
+##### Parameters
+
+ - **column**:  The column or columns to order results by.
+
+##### Returns
+
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object that belongs to the current [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object.
+
+##### Example
+
+```
+jSQL.deleteFrom('Users').where('Age').greaterThan(37).orderBy('Age').asc().limit(2, 7).execute();
+```
+
+----------
+
+#### `jSQLQuery.asc()`
+
+Used for "DELETE", "SELECT", and "UPDATE" queries to sort the result set, or the set of results to be altered or deleted, in an ASCENDING order.
+
+##### Returns
+
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object that belongs to the current [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object.
+
+##### Example
+
+```
+jSQL.deleteFrom('Users').where('Age').greaterThan(37).orderBy('Age').asc().limit(2, 7).execute();
+```
+
+----------
+
+#### `jSQLQuery.desc()`
+
+Used for "DELETE", "SELECT", and "UPDATE" queries to sort the result set, or the set of results to be altered or deleted, in an DESCENDING order.
+
+##### Returns
+
+ - The [`jSQLWhereClause`](https://github.com/Pamblam/jSQL/wiki/jSQLWhereClause-class) object that belongs to the current [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object.
+
+##### Example
+
+```
+jSQL.deleteFrom('Users').where('Age').greaterThan(37).orderBy('Age').desc().limit(2, 7).execute();
+```
+
+----------
+
 #### `jSQLQuery.from(table)`
 
 Used for ""SELECT" queries to define the table from which to pull the results.
