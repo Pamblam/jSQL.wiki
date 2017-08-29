@@ -16,6 +16,18 @@ Used for "CREATE" queries to set a flag that will prevent overwriting this table
 
 ##### Example
 
+----------
+
+#### `jSQLQuery.ignore()`
+
+Used for "INSERT" queries to set a flag that will prevent an error from being thrown on a key violation.
+
+##### Returns
+
+ - The [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object.
+
+##### Example
+
 ```
 jSQL.createTable('Users').ifNotExists().execute();
 ```
