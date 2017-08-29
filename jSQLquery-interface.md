@@ -29,7 +29,7 @@ Used for "INSERT" queries to set a flag that will prevent an error from being th
 ##### Example
 
 ```
-jSQL.createTable('Users').ifNotExists().execute();
+jSQL.insertInto('myTable').values({ID:0, Name:'Bob'}).ignore().execute();
 ```
 
 ----------
