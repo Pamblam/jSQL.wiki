@@ -1,5 +1,5 @@
 
-jSQL databases are stored on the user's hard drive but are loaded into memory when jSQL is loaded. For query speed, all database operations are made in memory and are not saved to the user's hard drive until [`jSQL.persist()`](#jsqlpersist) is called.
+jSQL databases are stored on the user's hard drive but are loaded into memory when jSQL is loaded. For query speed, all database operations are made in memory and are not saved to the user's hard drive until [`jSQL.commit()`](#jsqlcommit) is called.
 
 ----------
 
@@ -51,6 +51,19 @@ Commit any changes made to the database from memory to the user's hard drive.
 ```
 jSQL.dropTable('Users');
 jSQL.commit();
+```
+
+----------
+
+#### `jSQL.rollback()`
+
+Rollback any changes not yet committed.
+
+##### Example
+
+```
+jSQL.dropTable('Users');
+jSQL.rollback();
 ```
 
 ----------
