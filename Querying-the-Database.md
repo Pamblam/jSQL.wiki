@@ -30,13 +30,14 @@ jSQL.query('UPDATE `Users` SET Age = 0 WHERE Age <= 18').execute();
 ----------
 
 
-#### `jSQL.createTable(params)`
+#### `jSQL.createTable(params, keys)`
 
-Create a query that can create and populate a table new table in the database.
+Create a query that can create and populate a new table in the database.
 
 ##### Parameters
 
  - **params**: An object containing one property, it's name is the name of the table being created, it's value is an array of column definition objects. Each definition object contains a property for the name of the column, the column type and the arguments for the column type. See the Fun with DataTypes section for more info about types.
+ - **keys**: (optional) An array of objects representing primary keys to be applied to columns. Each object in the array must have a `column` and a `type` property. The `column` property is the column name (a string) [or column names (an array of strings) in the event of a compound key]. The type property is either "primary" for a primary key or "unique" for a unique key. A table may have only one primary key (compound or not), but many unique keys.
 
 ##### Returns
 
@@ -46,9 +47,12 @@ Create a query that can create and populate a table new table in the database.
 
 ```
 jSQL.createTable({Users:[
-    {name: "Name", type: "VARCHAR", args: [30]},
+    {name: "id", type:"INT", args:[] },
+    {name: "Full_Name", type: "VARCHAR", args: [30]},
     {name: "Age", type: "INT", args: []},
-]}).ifNotExists().execute();
+]}, [
+    {column: ["id", "Full_Name"], type: "primary"}
+]).ifNotExists().execute();
 ```
 
 
