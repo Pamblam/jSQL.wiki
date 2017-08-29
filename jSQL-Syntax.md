@@ -11,7 +11,7 @@ jSQL permits the use of backticks (`) around table and column names, but they ar
 
 ----------
 
-####SELECT Query syntax
+#### SELECT Query syntax
 ```
 SELECT
     [DISTINCT|DISTINCTROW|ALL]
@@ -26,17 +26,20 @@ SELECT
 ----------
 
 
-####CREATE Query syntax
+#### CREATE Query syntax
 ```
-CREATE TABLE [IF NOT EXISTS] tbl_name
-    (column name [column definition],...)
+CREATE TABLE [IF NOT EXISTS] tbl_name (
+    column name [ column definition ] [ PRIMARY [ KEY ] | UNIQUE [ KEY ] ] ,...
+    [PRIMARY KEY (column name, ...)],
+    [UNIQUE KEY (column name, ...)],
+)
 ```
 
 
 ----------
 
 
-####UPDATE Query syntax
+#### UPDATE Query syntax
 ```
 UPDATE table_name
     SET col_name1={expr1} [, col_name2={expr2] ...
@@ -49,9 +52,9 @@ UPDATE table_name
 ----------
 
 
-####INSERT Query syntax
+#### INSERT Query syntax
 ```
-INSERT INTO tbl_name
+INSERT [IGNORE] INTO tbl_name
     [(col_name,...)]
     VALUES (value,...)
 ```
@@ -60,7 +63,7 @@ INSERT INTO tbl_name
 ----------
 
 
-####DROP Query syntax
+#### DROP Query syntax
 ```
 DROP TABLE tbl_name
 ```
@@ -68,7 +71,7 @@ DROP TABLE tbl_name
 
 ----------
 
-####DELETE Query syntax
+#### DELETE Query syntax
 ```
 DELETE FROM tbl_name
     [WHERE where_condition]
