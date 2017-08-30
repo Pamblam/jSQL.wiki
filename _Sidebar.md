@@ -75,6 +75,11 @@
  - [Supported Types](https://github.com/Pamblam/jSQL/wiki/Fun-with-DataTypes#supported-types)
  - [Creating custom DataTypes](https://github.com/Pamblam/jSQL/wiki/Fun-with-DataTypes#creating-custom-datatypes)
 
+[**Error Handling**](https://github.com/Pamblam/jSQL/wiki/Error-Handling)
+ - [`jSQL.onError`](https://github.com/Pamblam/jSQL/wiki/Error-Handling#jsqlonerrorfunct)
+ - [`jSQL_Error` Exception Class](https://github.com/Pamblam/jSQL/wiki/Error-Handling#jsql_error-exception-class)
+ - [Error Codes](https://github.com/Pamblam/jSQL/wiki/Error-Handling#error-codes)
+
 [**Examples**](https://github.com/Pamblam/jSQL/wiki/Examples)
 
 [**License**](https://github.com/Pamblam/jSQL/wiki/License)
