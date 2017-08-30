@@ -1,6 +1,6 @@
 ![jSQL Logo](http://i.imgur.com/VQlJKOc.png)
 
-jSQL - Version 2.1  - *Now gluten free!*
+jSQL - Version 2.2  - *Now gluten free!*
 
 <hr>
 
@@ -39,6 +39,7 @@ jSQL (javascript Query Language) is a persistent client-side database and SQL en
 
 [**`jSQLQuery` interface**](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface)
  - [`jSQLQuery.ifNotExists`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlqueryifnotexists)
+ - [`jSQLQuery.ignore`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlqueryignore)
  - [`jSQLQuery.execute`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlqueryexecutepreparedvals)
  - [`jSQLQuery.fetch`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlqueryfetchmode)
  - [`jSQLQuery.fetchAll`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface#jsqlqueryfetchallmode)
