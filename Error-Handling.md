@@ -1,14 +1,14 @@
-jSQL will throw `jSQL_Error` exceptions for various errors. You can catch them with a `try..catch` or you can implement a function to be called when an exception is called.
+jSQL will throw [`jSQL_Error`](https://github.com/Pamblam/jSQL/wiki/Error-Handling#jsql_error-exception-class) exceptions for various errors. You can catch them with a `try..catch` or you can implement a function to be called when an exception is called.
 
 ----------
 
 #### `jSQL.onError(funct)`
 
-Register a function to be called before jSQL throws any exception. This function will be passed the `jSQL_Error` that will be thrown.
+Register a function to be called before jSQL throws any exception. This function will be passed the [`jSQL_Error`](https://github.com/Pamblam/jSQL/wiki/Error-Handling#jsql_error-exception-class) that will be thrown.
 
 ##### Parameters
 
- - **funct** - A function to be called before any `jSQL_Error` is thrown.
+ - **funct** - A function to be called before any [`jSQL_Error`](https://github.com/Pamblam/jSQL/wiki/Error-Handling#jsql_error-exception-class) is thrown.
 
 ##### Example
 
@@ -22,7 +22,7 @@ jSQL.reset();
 
 jSQL only throws instances of the `jSQL_Error` Exception class, which has three properties:
 
- - **jSQL_Error.error** - The error number (or undefined)
+ - **jSQL_Error.error** - The [error number](https://github.com/Pamblam/jSQL/wiki/Error-Handling#error-codes) (or undefined)
  - **jSQL_Error.stack** - The stack trace of the Exception (for debugging purposes)
  - **jSQL_Error.message** - The message associated with the given error code
 
@@ -30,7 +30,7 @@ jSQL only throws instances of the `jSQL_Error` Exception class, which has three 
 
 #### Error Codes
 
-| **Error Code** | **Error Message** |
+| **Error#** | **Error Message** |
 |----------------|-------------------|
 | 0001 | Corrupted function stored in data. |
 | 0002 | Attempted to aaply a non-function as an error handler. |
@@ -95,3 +95,4 @@ jSQL only throws instances of the `jSQL_Error` Exception class, which has three 
 | 0061 | Could not initiate a transaction. |
 | 0062 | Could not initiate a request. |
 | 0063 | Browser doesn't support Web SQL or IndexedDB. |
+| undefined | Unknown error. |
