@@ -1,6 +1,6 @@
 ![jSQL Logo](http://i.imgur.com/VQlJKOc.png)
 
-jSQL - Version 2.3  - *Now gluten free!*
+jSQL (Official) - Version 2.5  - *Now gluten free!*
 
 <hr>
 
