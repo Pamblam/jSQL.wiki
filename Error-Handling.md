@@ -95,4 +95,5 @@ jSQL only throws instances of the `jSQL_Error` Exception class, which has three 
 | 0061 | Could not initiate a transaction. |
 | 0062 | Could not initiate a request. |
 | 0063 | Browser doesn't support Web SQL or IndexedDB. |
+| 0064 | Unable to write to datastore file. |
 | undefined | Unknown error. |
