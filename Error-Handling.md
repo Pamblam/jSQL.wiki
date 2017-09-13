@@ -13,7 +13,9 @@ Register a function to be called before jSQL throws any exception. This function
 ##### Example
 
 ```
-jSQL.reset();
+jSQL.onError(function(e){
+    alert(e.message);
+});
 ```
 
 ----------
@@ -96,4 +98,6 @@ jSQL only throws instances of the `jSQL_Error` Exception class, which has three 
 | 0062 | Could not initiate a request. |
 | 0063 | Browser doesn't support Web SQL or IndexedDB. |
 | 0064 | Unable to write to datastore file. |
+| 0065 | AUTO_INCREMENT column must be a key. |
+| 0066 | AUTO_INCREMENT column must be an INT type. |
 | undefined | Unknown error. |
