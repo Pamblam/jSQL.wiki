@@ -29,7 +29,7 @@ SELECT
 #### CREATE Query syntax
 ```
 CREATE TABLE [IF NOT EXISTS] tbl_name (
-    column name [ column definition ] [ PRIMARY [ KEY ] | UNIQUE [ KEY ] ] ,...
+    column name [ column definition ] [ [ AUTO_INCREMENT ] PRIMARY [ KEY ] | UNIQUE [ KEY ] ] ,...
     [PRIMARY KEY (column name, ...)],
     [UNIQUE KEY (column name, ...)],
 )
