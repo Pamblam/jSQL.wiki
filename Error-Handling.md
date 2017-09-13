@@ -35,7 +35,7 @@ jSQL only throws instances of the `jSQL_Error` Exception class, which has three 
 | **Error#** | **Error Message** |
 |----------------|-------------------|
 | 0001 | Corrupted function stored in data. |
-| 0002 | Attempted to aaply a non-function as an error handler. |
+| 0002 | Attempted to apply a non-function as an error handler. |
 | 0003 | Invalid datatype definition. |
 | 0004 | DataType must have a `type` property. |
 | 0005 | DataType must have a `serialize` function. |
