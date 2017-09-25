@@ -24,24 +24,6 @@ jSQL.load(function(){
 ----------
 
 
-#### `jSQL.persist()` (Deprecated)
-
-Commit any changes made to the database from memory to the user's hard drive.
-
-##### Deprecated
-
-To be removed in future version. Use [`jSQL.commit()`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqlcommit) instead.
-
-##### Example
-
-```
-jSQL.dropTable('Users');
-jSQL.persist();
-```
-
-----------
-
-
 #### `jSQL.commit()`
 
 Commit any changes made to the database from memory to the user's hard drive.
