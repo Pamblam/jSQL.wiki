@@ -100,4 +100,5 @@ jSQL only throws instances of the `jSQL_Error` Exception class, which has three 
 | 0064 | Unable to write to datastore file. |
 | 0065 | AUTO_INCREMENT column must be a key. |
 | 0066 | AUTO_INCREMENT column must be an INT type. |
+| 0067 | API is out of memory, cannot store more data. |
 | undefined | Unknown error. |
