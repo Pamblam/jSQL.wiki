@@ -43,7 +43,7 @@ Create a query that can create and populate a new table in the database.
 
  - A [`jSQLQuery`](https://github.com/Pamblam/jSQL/wiki/jSQLquery-interface) object of type "CREATE".
 
-##### Example
+##### Example 1
 
 ```
 jSQL.createTable({Users:[
@@ -53,6 +53,24 @@ jSQL.createTable({Users:[
 ]}, [
     {column: ["id", "Full_Name"], type: "primary"}
 ]).ifNotExists().execute();
+```
+
+##### Example 2
+
+```
+jSQL.createTable({myTable: [
+    { name: "ID", type: "INT", args: [], key: "primary", auto_increment: true }, 
+    { name: "Name", type: "VARCHAR", args: [30] }
+]})
+```
+
+##### Example 3
+
+```
+jSQL.createTable({myTable: [
+    { name: "ID", type: "INT", args: [] }, 
+    { name: "Name", type: "VARCHAR", args: [30] }
+]})
 ```
 
 
