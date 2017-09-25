@@ -56,16 +56,3 @@ jSQL.rollback();
 An object containing a [`jSQLTable`](https://github.com/Pamblam/jSQL/wiki/jSQLTable-class) object for each of your tables. If you have a table called `myTable`, it is located in `jSQL.tables.myTable`.
 
 ----------
-
-#### `jSQL.commit()`
-
-Commit any changes made to the database from memory to the user's hard drive.
-
-##### Example
-
-```
-jSQL.dropTable('Users');
-jSQL.commit();
-```
-
-----------
