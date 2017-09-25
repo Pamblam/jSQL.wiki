@@ -1,6 +1,6 @@
 ![jSQL Logo](http://i.imgur.com/VQlJKOc.png)
 
-jSQL (Official) - Version 2.8  - *Now gluten free!*
+jSQL (Official) - Version 2.9  - *Now gluten free!*
 
 <hr>
 
@@ -17,6 +17,10 @@ jSQL (javascript Query Language) is a persistent client-side database and SQL en
  - [`jSQL.commit`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqlcommit)
  - [`jSQL.rollback`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqlrollback)
  - [`jSQL.tables`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqltables)
+
+[**Storage APIs**](https://github.com/Pamblam/jSQL/wiki/Storage-APIs)
+ - [`jSQL.setApiPriority`](https://github.com/Pamblam/jSQL/wiki/Storage-APIs#jsqlsetapipriorityapi-)
+ - [`jSQL.getApi`](https://github.com/Pamblam/jSQL/wiki/Storage-APIs#jsqlgetapi)
 
 [**Querying the Database**](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database)
  - [`jSQL.query`](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database#jsqlquerysqlquery)
