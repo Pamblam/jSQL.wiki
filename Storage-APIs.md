@@ -1,23 +1,34 @@
 
-jSQL databases are stored on the user's hard drive but are loaded into memory when jSQL is loaded. For query speed, all database operations are made in memory and are not saved to the user's hard drive until [`jSQL.commit()`](#jsqlcommit) is called.
+There are currently 5 ways jSQL can store data. If you're using Node, it will always use the filesystem API to store raw data in a file called `.jsqldatastore`, otherwise jSQL will attempt to use one of four other available APIs: `indexedDB`, `WebSQL`, `localStorage` or `cookies` - in that order. jSQL provides methods for you to prioritize which APIs are tried first and for you to see which one is actually used.
 
 ----------
 
 
-#### `jSQL.load(onLoadCallback)`
+#### `jSQL.setApiPriority(api [,...])`
 
-Register a callback to be fired when the database has been loaded into memory and is ready to be queried.
+Change the default API priority order. **This method must be called before `jSQL.load()`**.
 
 ##### Parameters
 
- - **onLoadCallback**: A function to be called when the database has been loaded.
+Pass it the name of the APIs you want to use in the order you want them tried. API names are: `indexedDBAPI`, `WebSQLAPI`, `localStorageAPI`, `cookieAPI`.
+
+##### Example
+
+```
+jSQL.setApiPriority('localStorageAPI', 'WebSQLAPI');
+```
+
+----------
+
+#### `jSQL.getApi()`
+
+Get the name of the API that is being used. Will return any of these: `indexedDBAPI`, `WebSQLAPI`, `localStorageAPI`, `cookieAPI`. This method must be called after jSQL has loaded (ie, inside the `jSQL.load()` callback.
 
 ##### Example
 
 ```
 jSQL.load(function(){
-    jSQL.createTable('Users', ['Name', `Age`]).ifNotExists().execute();
-    var allUsers = jSQL.select('*').from('Users').execute().fetchAll('ASSOC');
+    alert("jSQL is storing your data in: "+jSQL.getApi());
 });
 ```
 
