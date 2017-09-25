@@ -16,6 +16,13 @@ Used for "CREATE" queries to set a flag that will prevent overwriting this table
 
 ##### Example
 
+```
+jSQL.createTable({myTable: [
+    { name: "ID", type: "INT", args: [] }, 
+    { name: "Name", type: "VARCHAR", args: [30] }
+]}).ifNotExists().execute();
+```
+
 ----------
 
 #### `jSQLQuery.ignore()`
