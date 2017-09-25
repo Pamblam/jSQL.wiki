@@ -7,6 +7,10 @@
  - [`jSQL.rollback`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqlrollback)
  - [`jSQL.tables`](https://github.com/Pamblam/jSQL/wiki/Persistence-Management#jsqltables)
 
+[**Storage APIs**](https://github.com/Pamblam/jSQL/wiki/Storage-APIs)
+ - [`jSQL.setApiPriority`](https://github.com/Pamblam/jSQL/wiki/Storage-APIs#jsqlsetapipriorityapi-)
+ - [`jSQL.getApi`](https://github.com/Pamblam/jSQL/wiki/Storage-APIs#jsqlgetapi)
+
 [**Querying the Database**](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database)
  - [`jSQL.query`](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database#jsqlquerysqlquery)
  - [`jSQL.createTable`](https://github.com/Pamblam/jSQL/wiki/Querying-the-Database#jsqlcreatetableparams-keys)
