@@ -54,7 +54,7 @@ jSQL does provide an API for adding your own data type definitions, which is use
    - If string is shorter than *M*, string is right padded with spaces, if string is longer, it is truncated.
  - ENUM(*M*, *N*, ...)
    - Stores any of the pre-specified strings
-   - *M*, *N*, and any other arguments you ass to it will be available for insert in that column. Anything else will throw an error.
+   - *M*, *N*, and any other arguments you pass to it will be available for insert in that column. Anything else will throw an error.
 
 ##### Other Types
 
