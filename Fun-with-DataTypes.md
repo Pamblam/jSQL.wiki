@@ -7,27 +7,70 @@ jSQL does provide an API for adding your own data type definitions, which is use
 
 #### Supported Types
 
- - NUMERIC
+##### Numeric Types
+
+ - NUMERIC(*M*)
    - Aliases: NUMBER, DECIMAL, FLOAT
    - Stores types as numbers
-   - Will store 0 if a non number is stored.
-   - The current version of jSQL ignores all arguments for this data type.
+   - The optional *M* represents the display width of the number
+   - The perens are optional too if you are not providing an argument for *M*
+   - As in MySQL, the display width is for application use only and does not restrict the length of the value stored in the column.
+ - TINYINT(*M*)
+   - Store an integer between -128 and 127
+   - The optional *M* represents the display width of the number
+   - The perens are optional too if you are not providing an argument for *M*
+   - As in MySQL, the display width is for application use only and does not restrict the length of the value 
+ - SMALLINT(*M*)
+   - Store an integer between -32768 and 32767
+   - The optional *M* represents the display width of the number
+   - The perens are optional too if you are not providing an argument for *M*
+   - As in MySQL, the display width is for application use only and does not restrict the length of the value 
+ - MEDIUMINT(*M*)
+   - Store an integer between -8388608 and 8388607
+   - The optional *M* represents the display width of the number
+   - The perens are optional too if you are not providing an argument for *M*
+   - As in MySQL, the display width is for application use only and does not restrict the length of the value 
+ - INT(*M*)
+   - Store an integer between -2147483648 and 2147483647
+   - The optional *M* represents the display width of the number
+   - The perens are optional too if you are not providing an argument for *M*
+   - As in MySQL, the display width is for application use only and does not restrict the length of the value 
+ - BIGINT(*M*)
+   - Store an integer between -9007199254740991 and 9007199254740991
+   - The optional *M* represents the display width of the number
+   - The perens are optional too if you are not providing an argument for *M*
+   - As in MySQL, the display width is for application use only and does not restrict the length of the value 
+
+##### String Types
+
+ - VARCHAR(*M*)
+   - Store an string of varying length
+   - The optional *M* represents the length of the string
+   - The perens are optional too if you are not providing an argument for *M*
+   - As in MySQL, the length is for application use only and does not restrict the length of the value 
+ - CHAR(*M*)
+   - Stores a string of a fixed length
+   - The *M* represents the length of the string
+   - If string is shorter than *M*, string is right padded with spaces, if string is longer, it is truncated.
+ - ENUM(*M*, *N*, ...)
+   - Stores any of the pre-specified strings
+   - *M*, *N*, and any other arguments you ass to it will be available for insert in that column. Anything else will throw an error.
+
+##### Other Types
+
  - FUNCTION
    - Stores functions. 
-   - Will throw an error is non functions are stored.
+   - Will throw an error if non functions are stored.
+   - Must use a prepared statement to insert a function into a table.
  - BOOLEAN
    - Alias: BOOL 
    - Store boolean values
- - INT
-   - Store an integer
-   - The current version of jSQL ignores all arguments for this data type.
- - CHAR
-   - Aliases: VARCHAR, LONGTEXT, MEDIUMTEXT
-   - Stores a string
-   - The current version of jSQL ignores all arguments for this data type.
+ - JSON
+   - Stores a JSON object
+   - Must use a prepared statement to insert a JSON object (or Array) into a table
  - DATE
    - Stores a Javascript [Date object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)
-   - The current version of jSQL ignores all arguments for this data type.
+   - If using a prepared statement, you can insert an actual JS date object, otherwise any quoted string parsable by [`Date.parse()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse) will work.
  - AMBI
    - Stores functions and JS Date objects, everything else is converted to a string.
    
