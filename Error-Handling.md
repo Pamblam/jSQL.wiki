@@ -101,4 +101,6 @@ jSQL only throws instances of the `jSQL_Error` Exception class, which has three 
 | 0065 | AUTO_INCREMENT column must be a key. |
 | 0066 | AUTO_INCREMENT column must be an INT type. |
 | 0067 | API is out of memory, cannot store more data. |
+| 0068 | Invalid ENUM value. |
+| 0069 | NUMERIC or INT type invalid or out of range. |
 | undefined | Unknown error. |
