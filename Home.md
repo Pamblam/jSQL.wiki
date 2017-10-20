@@ -1,7 +1,5 @@
 ![jSQL Logo](http://i.imgur.com/VQlJKOc.png)
 
-jSQL (Official) - Version 2.9  - *Now gluten free!*
-
 <hr>
 
 jSQL (javascript Query Language) is a persistent client-side database and SQL engine that uses various methods to save a database to the user's hard drive for cross-browser persistence. jSQL can store nearly any type of data, from strings and numbers to functions and complex instances of custom objects. jSQL uses shims and low level APIs to support a wide range of browsers while maintaining efficiency without requiring any 3rds party libraries like jQuery.
