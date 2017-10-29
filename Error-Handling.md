@@ -28,6 +28,8 @@ jSQL only throws instances of the `jSQL_Error` Exception class, which has three 
  - **jSQL_Error.stack** - The stack trace of the Exception (for debugging purposes)
  - **jSQL_Error.message** - The message associated with the given error code
 
+`jSQL_Lexer_Error` and `jSQL_Parse_Error` inherit from the general `jSQL_Error`.
+
 ----------
 
 #### Error Codes
@@ -35,14 +37,11 @@ jSQL only throws instances of the `jSQL_Error` Exception class, which has three 
 | **Error#** | **Error Message** |
 |----------------|-------------------|
 | 0001 | Corrupted function stored in data. |
-| 0002 | Attempted to apply a non-function as an error handler. |
 | 0003 | Invalid datatype definition. |
 | 0004 | DataType must have a `type` property. |
 | 0005 | DataType must have a `serialize` function. |
 | 0006 | DataType must have an `unserialize` function. |
 | 0007 | Unsupported data type. |
-| 0008 | Invalid table types array. |
-| 0009 | Unable to convert columns to array. |
 | 0010 | Invalid constraint. |
 | 0011 | This table already has a primary key. |
 | 0012 | renameColumn expects and old column name and a new one, both must be strings. |
